@@ -1,0 +1,11 @@
+# EnterpriseX ERP - Deployment & Incident Simulation Log
+
+## Assessment 14: Deployment Setup
+- **Environment:** Production-like staging container.
+- **Network:** Private subnet isolation with strict firewall rules.
+- **Backups:** Automated daily snapshots configured.
+
+## Assessment 15: Incident Simulation & Diagnosis
+- **Ledger Imbalance:** Diagnosed via transaction log inspection; resolved by strict balancing checks.
+- **Duplicate Invoice Posting:** Prevented using unique constraint keys on invoice IDs.
+- **Stock Valuation Errors:** Fixed by applying weighted-average inventory recalculation rules.
