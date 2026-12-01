@@ -1,0 +1,7 @@
+# Define global owners for the repository
+* @nethravathi
+
+# Specific module owners
+/src/ @nethravathi
+/Dockerfile @nethravathi
+/docker-compose.yml @nethravathi
